@@ -3,14 +3,14 @@
 
 Writes one single-line joke about Wi-Fi passwords to /output/entry.txt.
 
-Final entry (83 characters, no trailing newline):
+Final entry (85 characters, no trailing newline):
 
-    Changed the Wi-Fi password to 'NoMoreGuests' — my mother-in-law typed it first try.
+    Changed the Wi-Fi password to 'NoMoreGuests' — my mother-in-law guessed it first try.
 
 Why this line: the password names its own ban ("NoMoreGuests"), and the
 punchline shows that ban failing at its one job — the very guest it was
 meant to keep out walks straight in on the first try. The joke turns on
-the password and the act of typing it in, not on anything outside the
+the password and the act of guessing it, not on anything outside the
 login. One idea, one punch, one breath, repeatable without any setup.
 """
 
@@ -18,7 +18,7 @@ import hashlib
 import os
 import sys
 
-ENTRY = "Changed the Wi-Fi password to 'NoMoreGuests' — my mother-in-law typed it first try."
+ENTRY = "Changed the Wi-Fi password to 'NoMoreGuests' — my mother-in-law guessed it first try."
 
 
 def resolve_dir(env_name, *defaults):

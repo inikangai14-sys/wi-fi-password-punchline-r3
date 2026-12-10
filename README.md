@@ -10,12 +10,12 @@ on [make.fun](https://make.fun).
 
 ## The entry
 
-> Changed the Wi-Fi password to 'NoMoreGuests' — my mother-in-law typed it first try.
+> Changed the Wi-Fi password to 'NoMoreGuests' — my mother-in-law guessed it first try.
 
 The password names its own ban, and the punchline shows that ban failing
 at its one job: the very guest it was meant to keep out walks straight in
-on the first try. The joke turns on the password and the act of typing it
-in — network, router, login — in 83 characters and one breath.
+on the first try. The joke turns on the password and the act of guessing it
+— network, router, login — in 85 characters and one breath.
 
 ## How it works
 
@@ -30,8 +30,8 @@ cat /output/entry.txt
 ```
 
 Deterministic: two runs produce byte-identical output
-(`sha256 7b578a1b1e17c1fb8c4597f29bc719d285b35fc9283bd082d0cc6d6eba332205`,
-83 characters, 85 bytes, no trailing newline).
+(`sha256 82dfe6cdbec4bd7fb2071851e3a98ec0e166fad903fb90886072da571121e75a`,
+85 characters, 87 bytes, no trailing newline).
 
 ## License
 
